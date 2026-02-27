@@ -1,0 +1,833 @@
+INFO  18:22:19,525 - Compiling source file: C:\Users\WinX\Desktop\Fakultet\Programski prevodioci 1\Projekat\workspace\MJCompiler\test\myTest.mj
+INFO  18:22:19,576 - #2 program
+INFO  18:22:19,576 - #43 myTest
+INFO  18:22:19,576 - #43 int
+INFO  18:22:19,578 - #43 niz1
+INFO  18:22:19,579 - #37 [
+INFO  18:22:19,579 - #38 ]
+INFO  18:22:19,579 - #33 ;
+INFO  18:22:19,580 - #43 int
+INFO  18:22:19,581 - #43 niz2
+INFO  18:22:19,581 - #37 [
+INFO  18:22:19,581 - #38 ]
+INFO  18:22:19,582 - #33 ;
+INFO  18:22:19,582 - #43 set
+INFO  18:22:19,582 - #43 s1
+INFO  18:22:19,582 - #33 ;
+INFO  18:22:19,582 - #39 {
+INFO  18:22:19,582 - #11 void
+INFO  18:22:19,584 - #43 main
+INFO  18:22:19,584 - #35 (
+INFO  18:22:19,584 - #36 )
+INFO  18:22:19,587 - #39 {
+INFO  18:22:19,592 - #43 niz1
+INFO  18:22:19,593 - #30 =
+INFO  18:22:19,594 - #7 new
+INFO  18:22:19,595 - #43 int
+INFO  18:22:19,595 - #37 [
+INFO  18:22:19,595 - #41 5
+INFO  18:22:19,595 - #38 ]
+INFO  18:22:19,597 - #33 ;
+INFO  18:22:19,598 - #43 niz1
+INFO  18:22:19,598 - #37 [
+INFO  18:22:19,599 - #41 0
+INFO  18:22:19,599 - #38 ]
+INFO  18:22:19,599 - #30 =
+INFO  18:22:19,599 - #41 1
+INFO  18:22:19,600 - #33 ;
+INFO  18:22:19,600 - #43 niz1
+INFO  18:22:19,600 - #37 [
+INFO  18:22:19,600 - #41 1
+INFO  18:22:19,600 - #38 ]
+INFO  18:22:19,600 - #30 =
+INFO  18:22:19,601 - #41 2
+INFO  18:22:19,601 - #33 ;
+INFO  18:22:19,601 - #43 niz1
+INFO  18:22:19,601 - #37 [
+INFO  18:22:19,601 - #41 2
+INFO  18:22:19,602 - #38 ]
+INFO  18:22:19,602 - #30 =
+INFO  18:22:19,602 - #41 3
+INFO  18:22:19,602 - #33 ;
+INFO  18:22:19,602 - #43 niz2
+INFO  18:22:19,602 - #30 =
+INFO  18:22:19,603 - #7 new
+INFO  18:22:19,603 - #43 int
+INFO  18:22:19,603 - #37 [
+INFO  18:22:19,603 - #41 3
+INFO  18:22:19,603 - #38 ]
+INFO  18:22:19,603 - #33 ;
+INFO  18:22:19,603 - #43 niz2
+INFO  18:22:19,603 - #37 [
+INFO  18:22:19,603 - #41 0
+INFO  18:22:19,603 - #38 ]
+INFO  18:22:19,604 - #30 =
+INFO  18:22:19,606 - #41 4
+INFO  18:22:19,606 - #33 ;
+INFO  18:22:19,606 - #43 niz2
+INFO  18:22:19,606 - #37 [
+INFO  18:22:19,607 - #41 1
+INFO  18:22:19,607 - #38 ]
+INFO  18:22:19,607 - #30 =
+INFO  18:22:19,607 - #41 5
+INFO  18:22:19,607 - #33 ;
+INFO  18:22:19,607 - #43 niz2
+INFO  18:22:19,607 - #37 [
+INFO  18:22:19,608 - #41 2
+INFO  18:22:19,608 - #38 ]
+INFO  18:22:19,608 - #30 =
+INFO  18:22:19,608 - #41 6
+INFO  18:22:19,608 - #33 ;
+INFO  18:22:19,608 - #43 s1
+INFO  18:22:19,608 - #30 =
+INFO  18:22:19,609 - #7 new
+INFO  18:22:19,609 - #43 set
+INFO  18:22:19,609 - #37 [
+INFO  18:22:19,609 - #41 10
+INFO  18:22:19,609 - #38 ]
+INFO  18:22:19,609 - #33 ;
+INFO  18:22:19,609 - #43 addAll
+INFO  18:22:19,609 - #35 (
+INFO  18:22:19,609 - #43 s1
+INFO  18:22:19,609 - #34 ,
+INFO  18:22:19,611 - #43 niz1
+INFO  18:22:19,611 - #36 )
+INFO  18:22:19,612 - #33 ;
+INFO  18:22:19,612 - #43 addAll
+INFO  18:22:19,612 - #35 (
+INFO  18:22:19,612 - #43 s1
+INFO  18:22:19,613 - #34 ,
+INFO  18:22:19,613 - #43 niz2
+INFO  18:22:19,613 - #36 )
+INFO  18:22:19,613 - #33 ;
+INFO  18:22:19,613 - #8 print
+INFO  18:22:19,613 - #35 (
+INFO  18:22:19,613 - #43 niz1
+INFO  18:22:19,613 - #36 )
+INFO  18:22:19,614 - #33 ;
+INFO  18:22:19,614 - #8 print
+INFO  18:22:19,614 - #35 (
+INFO  18:22:19,614 - #43 eol
+INFO  18:22:19,614 - #36 )
+INFO  18:22:19,615 - #33 ;
+INFO  18:22:19,615 - #8 print
+INFO  18:22:19,615 - #35 (
+INFO  18:22:19,615 - #43 niz2
+INFO  18:22:19,615 - #36 )
+INFO  18:22:19,615 - #33 ;
+INFO  18:22:19,617 - #8 print
+INFO  18:22:19,617 - #35 (
+INFO  18:22:19,618 - #43 eol
+INFO  18:22:19,618 - #36 )
+INFO  18:22:19,620 - #33 ;
+INFO  18:22:19,620 - #8 print
+INFO  18:22:19,620 - #35 (
+INFO  18:22:19,623 - #43 s1
+INFO  18:22:19,623 - #36 )
+INFO  18:22:19,624 - #33 ;
+INFO  18:22:19,624 - #8 print
+INFO  18:22:19,624 - #35 (
+INFO  18:22:19,624 - #43 eol
+INFO  18:22:19,624 - #36 )
+INFO  18:22:19,624 - #33 ;
+INFO  18:22:19,625 - #40 }
+INFO  18:22:19,625 - #40 }
+INFO  18:22:19,635 - Program(
+  ProgramName(
+   myTest
+  ) [ProgramName]
+  ConstVarDeclsVar(
+    ConstVarDeclsVar(
+      ConstVarDeclsVar(
+        ConstVarDeclsEpsilon(
+        ) [ConstVarDeclsEpsilon]
+        VarDeclList(
+          Type(
+           int
+          ) [Type]
+          VarDeclArray(
+           niz1
+          ) [VarDeclArray]
+          VarDeclsEnd(
+          ) [VarDeclsEnd]
+        ) [VarDeclList]
+      ) [ConstVarDeclsVar]
+      VarDeclList(
+        Type(
+         int
+        ) [Type]
+        VarDeclArray(
+         niz2
+        ) [VarDeclArray]
+        VarDeclsEnd(
+        ) [VarDeclsEnd]
+      ) [VarDeclList]
+    ) [ConstVarDeclsVar]
+    VarDeclList(
+      Type(
+       set
+      ) [Type]
+      VarDeclVar(
+       s1
+      ) [VarDeclVar]
+      VarDeclsEnd(
+      ) [VarDeclsEnd]
+    ) [VarDeclList]
+  ) [ConstVarDeclsVar]
+  MethodDeclListMethod(
+    MethodDeclListEpsilon(
+    ) [MethodDeclListEpsilon]
+    MethodDecl(
+      MethodSignatureVoid(
+       main
+      ) [MethodSignatureVoid]
+      FormParsFalse(
+      ) [FormParsFalse]
+      MethodVarDeclListFalse(
+      ) [MethodVarDeclListFalse]
+      StatementListTrue(
+        StatementListTrue(
+          StatementListTrue(
+            StatementListTrue(
+              StatementListTrue(
+                StatementListTrue(
+                  StatementListTrue(
+                    StatementListTrue(
+                      StatementListTrue(
+                        StatementListTrue(
+                          StatementListTrue(
+                            StatementListTrue(
+                              StatementListTrue(
+                                StatementListTrue(
+                                  StatementListTrue(
+                                    StatementListTrue(
+                                      StatementListTrue(
+                                        StatementListFalse(
+                                        ) [StatementListFalse]
+                                        StatementSingle(
+                                          SingleStatementDesignatorStatement(
+                                            DesignatorStatementAssign(
+                                              DesignatorVar(
+                                               niz1
+                                              ) [DesignatorVar]
+                                              Assignop(
+                                              ) [Assignop]
+                                              DesignatorStatementAssignValueExpr(
+                                                Expr(
+                                                  AddopTermListEnd(
+                                                    Term(
+                                                      MulopFactorListEnd(
+                                                        SignedFactorPositive(
+                                                          FactorNew(
+                                                            Type(
+                                                             int
+                                                            ) [Type]
+                                                            Expr(
+                                                              AddopTermListEnd(
+                                                                Term(
+                                                                  MulopFactorListEnd(
+                                                                    SignedFactorPositive(
+                                                                      FactorNumber(
+                                                                       5
+                                                                      ) [FactorNumber]
+                                                                    ) [SignedFactorPositive]
+                                                                  ) [MulopFactorListEnd]
+                                                                ) [Term]
+                                                              ) [AddopTermListEnd]
+                                                            ) [Expr]
+                                                          ) [FactorNew]
+                                                        ) [SignedFactorPositive]
+                                                      ) [MulopFactorListEnd]
+                                                    ) [Term]
+                                                  ) [AddopTermListEnd]
+                                                ) [Expr]
+                                              ) [DesignatorStatementAssignValueExpr]
+                                            ) [DesignatorStatementAssign]
+                                          ) [SingleStatementDesignatorStatement]
+                                        ) [StatementSingle]
+                                      ) [StatementListTrue]
+                                      StatementSingle(
+                                        SingleStatementDesignatorStatement(
+                                          DesignatorStatementAssign(
+                                            DesignatorArray(
+                                              DesignatorArrayName(
+                                               niz1
+                                              ) [DesignatorArrayName]
+                                              Expr(
+                                                AddopTermListEnd(
+                                                  Term(
+                                                    MulopFactorListEnd(
+                                                      SignedFactorPositive(
+                                                        FactorNumber(
+                                                         0
+                                                        ) [FactorNumber]
+                                                      ) [SignedFactorPositive]
+                                                    ) [MulopFactorListEnd]
+                                                  ) [Term]
+                                                ) [AddopTermListEnd]
+                                              ) [Expr]
+                                            ) [DesignatorArray]
+                                            Assignop(
+                                            ) [Assignop]
+                                            DesignatorStatementAssignValueExpr(
+                                              Expr(
+                                                AddopTermListEnd(
+                                                  Term(
+                                                    MulopFactorListEnd(
+                                                      SignedFactorPositive(
+                                                        FactorNumber(
+                                                         1
+                                                        ) [FactorNumber]
+                                                      ) [SignedFactorPositive]
+                                                    ) [MulopFactorListEnd]
+                                                  ) [Term]
+                                                ) [AddopTermListEnd]
+                                              ) [Expr]
+                                            ) [DesignatorStatementAssignValueExpr]
+                                          ) [DesignatorStatementAssign]
+                                        ) [SingleStatementDesignatorStatement]
+                                      ) [StatementSingle]
+                                    ) [StatementListTrue]
+                                    StatementSingle(
+                                      SingleStatementDesignatorStatement(
+                                        DesignatorStatementAssign(
+                                          DesignatorArray(
+                                            DesignatorArrayName(
+                                             niz1
+                                            ) [DesignatorArrayName]
+                                            Expr(
+                                              AddopTermListEnd(
+                                                Term(
+                                                  MulopFactorListEnd(
+                                                    SignedFactorPositive(
+                                                      FactorNumber(
+                                                       1
+                                                      ) [FactorNumber]
+                                                    ) [SignedFactorPositive]
+                                                  ) [MulopFactorListEnd]
+                                                ) [Term]
+                                              ) [AddopTermListEnd]
+                                            ) [Expr]
+                                          ) [DesignatorArray]
+                                          Assignop(
+                                          ) [Assignop]
+                                          DesignatorStatementAssignValueExpr(
+                                            Expr(
+                                              AddopTermListEnd(
+                                                Term(
+                                                  MulopFactorListEnd(
+                                                    SignedFactorPositive(
+                                                      FactorNumber(
+                                                       2
+                                                      ) [FactorNumber]
+                                                    ) [SignedFactorPositive]
+                                                  ) [MulopFactorListEnd]
+                                                ) [Term]
+                                              ) [AddopTermListEnd]
+                                            ) [Expr]
+                                          ) [DesignatorStatementAssignValueExpr]
+                                        ) [DesignatorStatementAssign]
+                                      ) [SingleStatementDesignatorStatement]
+                                    ) [StatementSingle]
+                                  ) [StatementListTrue]
+                                  StatementSingle(
+                                    SingleStatementDesignatorStatement(
+                                      DesignatorStatementAssign(
+                                        DesignatorArray(
+                                          DesignatorArrayName(
+                                           niz1
+                                          ) [DesignatorArrayName]
+                                          Expr(
+                                            AddopTermListEnd(
+                                              Term(
+                                                MulopFactorListEnd(
+                                                  SignedFactorPositive(
+                                                    FactorNumber(
+                                                     2
+                                                    ) [FactorNumber]
+                                                  ) [SignedFactorPositive]
+                                                ) [MulopFactorListEnd]
+                                              ) [Term]
+                                            ) [AddopTermListEnd]
+                                          ) [Expr]
+                                        ) [DesignatorArray]
+                                        Assignop(
+                                        ) [Assignop]
+                                        DesignatorStatementAssignValueExpr(
+                                          Expr(
+                                            AddopTermListEnd(
+                                              Term(
+                                                MulopFactorListEnd(
+                                                  SignedFactorPositive(
+                                                    FactorNumber(
+                                                     3
+                                                    ) [FactorNumber]
+                                                  ) [SignedFactorPositive]
+                                                ) [MulopFactorListEnd]
+                                              ) [Term]
+                                            ) [AddopTermListEnd]
+                                          ) [Expr]
+                                        ) [DesignatorStatementAssignValueExpr]
+                                      ) [DesignatorStatementAssign]
+                                    ) [SingleStatementDesignatorStatement]
+                                  ) [StatementSingle]
+                                ) [StatementListTrue]
+                                StatementSingle(
+                                  SingleStatementDesignatorStatement(
+                                    DesignatorStatementAssign(
+                                      DesignatorVar(
+                                       niz2
+                                      ) [DesignatorVar]
+                                      Assignop(
+                                      ) [Assignop]
+                                      DesignatorStatementAssignValueExpr(
+                                        Expr(
+                                          AddopTermListEnd(
+                                            Term(
+                                              MulopFactorListEnd(
+                                                SignedFactorPositive(
+                                                  FactorNew(
+                                                    Type(
+                                                     int
+                                                    ) [Type]
+                                                    Expr(
+                                                      AddopTermListEnd(
+                                                        Term(
+                                                          MulopFactorListEnd(
+                                                            SignedFactorPositive(
+                                                              FactorNumber(
+                                                               3
+                                                              ) [FactorNumber]
+                                                            ) [SignedFactorPositive]
+                                                          ) [MulopFactorListEnd]
+                                                        ) [Term]
+                                                      ) [AddopTermListEnd]
+                                                    ) [Expr]
+                                                  ) [FactorNew]
+                                                ) [SignedFactorPositive]
+                                              ) [MulopFactorListEnd]
+                                            ) [Term]
+                                          ) [AddopTermListEnd]
+                                        ) [Expr]
+                                      ) [DesignatorStatementAssignValueExpr]
+                                    ) [DesignatorStatementAssign]
+                                  ) [SingleStatementDesignatorStatement]
+                                ) [StatementSingle]
+                              ) [StatementListTrue]
+                              StatementSingle(
+                                SingleStatementDesignatorStatement(
+                                  DesignatorStatementAssign(
+                                    DesignatorArray(
+                                      DesignatorArrayName(
+                                       niz2
+                                      ) [DesignatorArrayName]
+                                      Expr(
+                                        AddopTermListEnd(
+                                          Term(
+                                            MulopFactorListEnd(
+                                              SignedFactorPositive(
+                                                FactorNumber(
+                                                 0
+                                                ) [FactorNumber]
+                                              ) [SignedFactorPositive]
+                                            ) [MulopFactorListEnd]
+                                          ) [Term]
+                                        ) [AddopTermListEnd]
+                                      ) [Expr]
+                                    ) [DesignatorArray]
+                                    Assignop(
+                                    ) [Assignop]
+                                    DesignatorStatementAssignValueExpr(
+                                      Expr(
+                                        AddopTermListEnd(
+                                          Term(
+                                            MulopFactorListEnd(
+                                              SignedFactorPositive(
+                                                FactorNumber(
+                                                 4
+                                                ) [FactorNumber]
+                                              ) [SignedFactorPositive]
+                                            ) [MulopFactorListEnd]
+                                          ) [Term]
+                                        ) [AddopTermListEnd]
+                                      ) [Expr]
+                                    ) [DesignatorStatementAssignValueExpr]
+                                  ) [DesignatorStatementAssign]
+                                ) [SingleStatementDesignatorStatement]
+                              ) [StatementSingle]
+                            ) [StatementListTrue]
+                            StatementSingle(
+                              SingleStatementDesignatorStatement(
+                                DesignatorStatementAssign(
+                                  DesignatorArray(
+                                    DesignatorArrayName(
+                                     niz2
+                                    ) [DesignatorArrayName]
+                                    Expr(
+                                      AddopTermListEnd(
+                                        Term(
+                                          MulopFactorListEnd(
+                                            SignedFactorPositive(
+                                              FactorNumber(
+                                               1
+                                              ) [FactorNumber]
+                                            ) [SignedFactorPositive]
+                                          ) [MulopFactorListEnd]
+                                        ) [Term]
+                                      ) [AddopTermListEnd]
+                                    ) [Expr]
+                                  ) [DesignatorArray]
+                                  Assignop(
+                                  ) [Assignop]
+                                  DesignatorStatementAssignValueExpr(
+                                    Expr(
+                                      AddopTermListEnd(
+                                        Term(
+                                          MulopFactorListEnd(
+                                            SignedFactorPositive(
+                                              FactorNumber(
+                                               5
+                                              ) [FactorNumber]
+                                            ) [SignedFactorPositive]
+                                          ) [MulopFactorListEnd]
+                                        ) [Term]
+                                      ) [AddopTermListEnd]
+                                    ) [Expr]
+                                  ) [DesignatorStatementAssignValueExpr]
+                                ) [DesignatorStatementAssign]
+                              ) [SingleStatementDesignatorStatement]
+                            ) [StatementSingle]
+                          ) [StatementListTrue]
+                          StatementSingle(
+                            SingleStatementDesignatorStatement(
+                              DesignatorStatementAssign(
+                                DesignatorArray(
+                                  DesignatorArrayName(
+                                   niz2
+                                  ) [DesignatorArrayName]
+                                  Expr(
+                                    AddopTermListEnd(
+                                      Term(
+                                        MulopFactorListEnd(
+                                          SignedFactorPositive(
+                                            FactorNumber(
+                                             2
+                                            ) [FactorNumber]
+                                          ) [SignedFactorPositive]
+                                        ) [MulopFactorListEnd]
+                                      ) [Term]
+                                    ) [AddopTermListEnd]
+                                  ) [Expr]
+                                ) [DesignatorArray]
+                                Assignop(
+                                ) [Assignop]
+                                DesignatorStatementAssignValueExpr(
+                                  Expr(
+                                    AddopTermListEnd(
+                                      Term(
+                                        MulopFactorListEnd(
+                                          SignedFactorPositive(
+                                            FactorNumber(
+                                             6
+                                            ) [FactorNumber]
+                                          ) [SignedFactorPositive]
+                                        ) [MulopFactorListEnd]
+                                      ) [Term]
+                                    ) [AddopTermListEnd]
+                                  ) [Expr]
+                                ) [DesignatorStatementAssignValueExpr]
+                              ) [DesignatorStatementAssign]
+                            ) [SingleStatementDesignatorStatement]
+                          ) [StatementSingle]
+                        ) [StatementListTrue]
+                        StatementSingle(
+                          SingleStatementDesignatorStatement(
+                            DesignatorStatementAssign(
+                              DesignatorVar(
+                               s1
+                              ) [DesignatorVar]
+                              Assignop(
+                              ) [Assignop]
+                              DesignatorStatementAssignValueExpr(
+                                Expr(
+                                  AddopTermListEnd(
+                                    Term(
+                                      MulopFactorListEnd(
+                                        SignedFactorPositive(
+                                          FactorNew(
+                                            Type(
+                                             set
+                                            ) [Type]
+                                            Expr(
+                                              AddopTermListEnd(
+                                                Term(
+                                                  MulopFactorListEnd(
+                                                    SignedFactorPositive(
+                                                      FactorNumber(
+                                                       10
+                                                      ) [FactorNumber]
+                                                    ) [SignedFactorPositive]
+                                                  ) [MulopFactorListEnd]
+                                                ) [Term]
+                                              ) [AddopTermListEnd]
+                                            ) [Expr]
+                                          ) [FactorNew]
+                                        ) [SignedFactorPositive]
+                                      ) [MulopFactorListEnd]
+                                    ) [Term]
+                                  ) [AddopTermListEnd]
+                                ) [Expr]
+                              ) [DesignatorStatementAssignValueExpr]
+                            ) [DesignatorStatementAssign]
+                          ) [SingleStatementDesignatorStatement]
+                        ) [StatementSingle]
+                      ) [StatementListTrue]
+                      StatementSingle(
+                        SingleStatementDesignatorStatement(
+                          DesignatorStatementMethod(
+                            DesignatorVar(
+                             addAll
+                            ) [DesignatorVar]
+                            ActParsMore(
+                              ActPar(
+                                Expr(
+                                  AddopTermListEnd(
+                                    Term(
+                                      MulopFactorListEnd(
+                                        SignedFactorPositive(
+                                          FactorVar(
+                                            DesignatorVar(
+                                             s1
+                                            ) [DesignatorVar]
+                                          ) [FactorVar]
+                                        ) [SignedFactorPositive]
+                                      ) [MulopFactorListEnd]
+                                    ) [Term]
+                                  ) [AddopTermListEnd]
+                                ) [Expr]
+                              ) [ActPar]
+                              ActParListMore(
+                                ActPar(
+                                  Expr(
+                                    AddopTermListEnd(
+                                      Term(
+                                        MulopFactorListEnd(
+                                          SignedFactorPositive(
+                                            FactorVar(
+                                              DesignatorVar(
+                                               niz1
+                                              ) [DesignatorVar]
+                                            ) [FactorVar]
+                                          ) [SignedFactorPositive]
+                                        ) [MulopFactorListEnd]
+                                      ) [Term]
+                                    ) [AddopTermListEnd]
+                                  ) [Expr]
+                                ) [ActPar]
+                                ActParListEnd(
+                                ) [ActParListEnd]
+                              ) [ActParListMore]
+                            ) [ActParsMore]
+                          ) [DesignatorStatementMethod]
+                        ) [SingleStatementDesignatorStatement]
+                      ) [StatementSingle]
+                    ) [StatementListTrue]
+                    StatementSingle(
+                      SingleStatementDesignatorStatement(
+                        DesignatorStatementMethod(
+                          DesignatorVar(
+                           addAll
+                          ) [DesignatorVar]
+                          ActParsMore(
+                            ActPar(
+                              Expr(
+                                AddopTermListEnd(
+                                  Term(
+                                    MulopFactorListEnd(
+                                      SignedFactorPositive(
+                                        FactorVar(
+                                          DesignatorVar(
+                                           s1
+                                          ) [DesignatorVar]
+                                        ) [FactorVar]
+                                      ) [SignedFactorPositive]
+                                    ) [MulopFactorListEnd]
+                                  ) [Term]
+                                ) [AddopTermListEnd]
+                              ) [Expr]
+                            ) [ActPar]
+                            ActParListMore(
+                              ActPar(
+                                Expr(
+                                  AddopTermListEnd(
+                                    Term(
+                                      MulopFactorListEnd(
+                                        SignedFactorPositive(
+                                          FactorVar(
+                                            DesignatorVar(
+                                             niz2
+                                            ) [DesignatorVar]
+                                          ) [FactorVar]
+                                        ) [SignedFactorPositive]
+                                      ) [MulopFactorListEnd]
+                                    ) [Term]
+                                  ) [AddopTermListEnd]
+                                ) [Expr]
+                              ) [ActPar]
+                              ActParListEnd(
+                              ) [ActParListEnd]
+                            ) [ActParListMore]
+                          ) [ActParsMore]
+                        ) [DesignatorStatementMethod]
+                      ) [SingleStatementDesignatorStatement]
+                    ) [StatementSingle]
+                  ) [StatementListTrue]
+                  StatementSingle(
+                    SingleStatementPrint1(
+                      Expr(
+                        AddopTermListEnd(
+                          Term(
+                            MulopFactorListEnd(
+                              SignedFactorPositive(
+                                FactorVar(
+                                  DesignatorVar(
+                                   niz1
+                                  ) [DesignatorVar]
+                                ) [FactorVar]
+                              ) [SignedFactorPositive]
+                            ) [MulopFactorListEnd]
+                          ) [Term]
+                        ) [AddopTermListEnd]
+                      ) [Expr]
+                    ) [SingleStatementPrint1]
+                  ) [StatementSingle]
+                ) [StatementListTrue]
+                StatementSingle(
+                  SingleStatementPrint1(
+                    Expr(
+                      AddopTermListEnd(
+                        Term(
+                          MulopFactorListEnd(
+                            SignedFactorPositive(
+                              FactorVar(
+                                DesignatorVar(
+                                 eol
+                                ) [DesignatorVar]
+                              ) [FactorVar]
+                            ) [SignedFactorPositive]
+                          ) [MulopFactorListEnd]
+                        ) [Term]
+                      ) [AddopTermListEnd]
+                    ) [Expr]
+                  ) [SingleStatementPrint1]
+                ) [StatementSingle]
+              ) [StatementListTrue]
+              StatementSingle(
+                SingleStatementPrint1(
+                  Expr(
+                    AddopTermListEnd(
+                      Term(
+                        MulopFactorListEnd(
+                          SignedFactorPositive(
+                            FactorVar(
+                              DesignatorVar(
+                               niz2
+                              ) [DesignatorVar]
+                            ) [FactorVar]
+                          ) [SignedFactorPositive]
+                        ) [MulopFactorListEnd]
+                      ) [Term]
+                    ) [AddopTermListEnd]
+                  ) [Expr]
+                ) [SingleStatementPrint1]
+              ) [StatementSingle]
+            ) [StatementListTrue]
+            StatementSingle(
+              SingleStatementPrint1(
+                Expr(
+                  AddopTermListEnd(
+                    Term(
+                      MulopFactorListEnd(
+                        SignedFactorPositive(
+                          FactorVar(
+                            DesignatorVar(
+                             eol
+                            ) [DesignatorVar]
+                          ) [FactorVar]
+                        ) [SignedFactorPositive]
+                      ) [MulopFactorListEnd]
+                    ) [Term]
+                  ) [AddopTermListEnd]
+                ) [Expr]
+              ) [SingleStatementPrint1]
+            ) [StatementSingle]
+          ) [StatementListTrue]
+          StatementSingle(
+            SingleStatementPrint1(
+              Expr(
+                AddopTermListEnd(
+                  Term(
+                    MulopFactorListEnd(
+                      SignedFactorPositive(
+                        FactorVar(
+                          DesignatorVar(
+                           s1
+                          ) [DesignatorVar]
+                        ) [FactorVar]
+                      ) [SignedFactorPositive]
+                    ) [MulopFactorListEnd]
+                  ) [Term]
+                ) [AddopTermListEnd]
+              ) [Expr]
+            ) [SingleStatementPrint1]
+          ) [StatementSingle]
+        ) [StatementListTrue]
+        StatementSingle(
+          SingleStatementPrint1(
+            Expr(
+              AddopTermListEnd(
+                Term(
+                  MulopFactorListEnd(
+                    SignedFactorPositive(
+                      FactorVar(
+                        DesignatorVar(
+                         eol
+                        ) [DesignatorVar]
+                      ) [FactorVar]
+                    ) [SignedFactorPositive]
+                  ) [MulopFactorListEnd]
+                ) [Term]
+              ) [AddopTermListEnd]
+            ) [Expr]
+          ) [SingleStatementPrint1]
+        ) [StatementSingle]
+      ) [StatementListTrue]
+    ) [MethodDecl]
+  ) [MethodDeclListMethod]
+) [Program]
+INFO  18:22:19,636 - ===================================
+INFO  18:22:19,642 - Pretraga na 13(niz1), nadjeno Var niz1: Arr of int, 0, 0 
+INFO  18:22:19,642 - Pretraga na 14(niz1), nadjeno Var niz1: Arr of int, 0, 0 
+INFO  18:22:19,642 - Pretraga na 14(niz1), nadjeno Var niz1: Arr of int, 0, 0 
+INFO  18:22:19,642 - Pretraga na 14(niz1), nadjeno Var niz1: Arr of int, 0, 0 
+INFO  18:22:19,642 - Pretraga na 16(niz2), nadjeno Var niz2: Arr of int, 1, 0 
+INFO  18:22:19,642 - Pretraga na 17(niz2), nadjeno Var niz2: Arr of int, 1, 0 
+INFO  18:22:19,642 - Pretraga na 17(niz2), nadjeno Var niz2: Arr of int, 1, 0 
+INFO  18:22:19,642 - Pretraga na 17(niz2), nadjeno Var niz2: Arr of int, 1, 0 
+INFO  18:22:19,642 - Pretraga na 19(s1), nadjeno Var s1: set, 2, 0 
+INFO  18:22:19,642 - Pretraga na 20(addAll), nadjeno Meth addAll: none, 0, 2 
+INFO  18:22:19,643 - Pretraga na 20(s1), nadjeno Var s1: set, 2, 0 
+INFO  18:22:19,643 - Pretraga na 20(niz1), nadjeno Var niz1: Arr of int, 0, 0 
+INFO  18:22:19,643 - Pretraga na 20(addAll), nadjeno Meth addAll: none, 0, 2 
+INFO  18:22:19,643 - Pretraga na 21(addAll), nadjeno Meth addAll: none, 0, 2 
+INFO  18:22:19,643 - Pretraga na 21(s1), nadjeno Var s1: set, 2, 0 
+INFO  18:22:19,643 - Pretraga na 21(niz2), nadjeno Var niz2: Arr of int, 1, 0 
+INFO  18:22:19,643 - Pretraga na 21(addAll), nadjeno Meth addAll: none, 0, 2 
+INFO  18:22:19,643 - Pretraga na 22(niz1), nadjeno Var niz1: Arr of int, 0, 0 
+INFO  18:22:19,643 - Pretraga na 23(eol), nadjeno Con eol: char, 10, 0 
+INFO  18:22:19,643 - Pretraga na 24(niz2), nadjeno Var niz2: Arr of int, 1, 0 
+INFO  18:22:19,643 - Pretraga na 25(eol), nadjeno Con eol: char, 10, 0 
+INFO  18:22:19,643 - Pretraga na 26(s1), nadjeno Var s1: set, 2, 0 
+INFO  18:22:19,643 - Pretraga na 27(eol), nadjeno Con eol: char, 10, 0 
+INFO  18:22:19,643 - ===================================
+INFO  18:22:19,648 - Parsiranje uspesno zavrseno!

@@ -1,0 +1,365 @@
+package rs.ac.bg.etf.pp1;
+
+import java_cup.runtime.*;
+import org.apache.log4j.*;
+
+// import java.io.*;
+import rs.ac.bg.etf.pp1.ast.*;
+
+parser code {:
+	
+	boolean errorDetected = false;
+	
+	Logger log = Logger.getLogger(getClass());
+   
+   
+    // slede redefinisani metodi za prijavu gresaka radi izmene teksta poruke
+     
+    public void report_fatal_error(String message, Object info) throws java.lang.Exception {
+      done_parsing();
+      report_error(message, info);
+    }
+  
+    public void syntax_error(Symbol cur_token) {
+        report_error("\nSintaksna greska", cur_token);
+    }
+  
+    public void unrecovered_syntax_error(Symbol cur_token) throws java.lang.Exception {
+        report_fatal_error("Fatalna greska, parsiranje se ne moze nastaviti", cur_token);
+    }
+
+    public void report_error(String message, Object info) {
+    	errorDetected = true;
+    	StringBuilder msg = new StringBuilder(message); 
+    	if (info instanceof Symbol)
+            msg.append (" na liniji ").append(((Symbol)info).left);
+        log.error(msg.toString());
+    }
+    
+    public void report_info(String message, Object info) {
+    	StringBuilder msg = new StringBuilder(message); 
+    	if (info instanceof Symbol)
+            msg.append (" na liniji ").append(((Symbol)info).left);
+        log.info(msg.toString());
+    }
+    
+:}
+
+scan with {:
+	Symbol s = this.getScanner().next_token();
+	if (s != null && s.value != null) 
+		log.info(s.toString() + " " + s.value.toString());
+	return s;
+:}
+
+terminal PROG, BREAK, ELSE, CONST, IF, NEW, PRINT, READ, RETURN, VOID, CONTINUE, UNION, DO, WHILE, MAP;
+terminal PLUS, MINUS, MUL, DIV, REM, EQUAL, NOTEQUAL, GREATER, GREATEREQUAL, LESS, LESSEQUAL, AND, OR, ASSIGN, INC, DEC, SEMI, COMMA, LPAREN, RPAREN, LBRACKET, RBRACKET, LBRACE, RBRACE;
+terminal Integer NUMBER, BOOL;
+terminal String IDENT;
+terminal Character CHARACTER;
+
+nonterminal Program;
+nonterminal ProgramName;
+nonterminal ConstVarDeclList;
+nonterminal ConstDeclList;
+nonterminal ConstDecl;
+nonterminal ConstDecls;
+nonterminal Constant;
+nonterminal VarDeclList;
+nonterminal VarDecl;
+nonterminal VarDecls;
+nonterminal rs.etf.pp1.symboltable.concepts.Struct Type;
+nonterminal MethodDeclList;
+nonterminal MethodDecl;
+nonterminal MethodVarDeclList;
+nonterminal rs.etf.pp1.symboltable.concepts.Obj MethodSignature;
+nonterminal FormPars;
+nonterminal FormParList;
+nonterminal FormParDecl;
+nonterminal StatementList;
+nonterminal Statement;
+nonterminal SingleStatement;
+nonterminal ElseStatement;
+nonterminal ElseNonterminal;
+nonterminal Statements;
+nonterminal rs.etf.pp1.symboltable.concepts.Struct Expr;
+nonterminal rs.etf.pp1.symboltable.concepts.Struct AddopTermList;
+nonterminal rs.etf.pp1.symboltable.concepts.Struct Term;
+nonterminal rs.etf.pp1.symboltable.concepts.Struct MulopFactorList;
+nonterminal rs.etf.pp1.symboltable.concepts.Struct SignedFactor;
+nonterminal rs.etf.pp1.symboltable.concepts.Struct Factor;
+nonterminal ActPars;
+nonterminal ActParList;
+nonterminal ActPar;
+nonterminal Condition;
+nonterminal CondTermList;
+nonterminal CondTerm;
+nonterminal CondFactList;
+nonterminal rs.etf.pp1.symboltable.concepts.Struct CondFact;
+nonterminal DesignatorStatement;
+nonterminal DesignatorStatementAssignValue;
+nonterminal rs.etf.pp1.symboltable.concepts.Obj Designator;
+nonterminal rs.etf.pp1.symboltable.concepts.Obj DesignatorArrayName;
+nonterminal DoNonterminal;
+nonterminal WhileNonterminal;
+nonterminal Label;
+nonterminal Assignop;
+nonterminal Relop;
+nonterminal Addop;
+nonterminal Mulop;
+nonterminal Setop; 
+
+precedence left ELSE;
+
+Program ::= (Program) PROG ProgramName ConstVarDeclList LBRACE MethodDeclList RBRACE;
+
+ProgramName ::= (ProgramName) IDENT:programName;
+
+ConstVarDeclList ::= (ConstVarDeclsConst) ConstVarDeclList ConstDeclList  
+					|
+					(ConstVarDeclsVar) ConstVarDeclList VarDeclList
+					|
+					(ConstVarDeclsEpsilon) /* epsilon */ 
+					;
+					
+ConstDeclList ::= (ConstDeclList) CONST Type ConstDecl ConstDecls SEMI;
+
+ConstDecl ::= (ConstDecl) IDENT:constIdent ASSIGN Constant;
+
+ConstDecls ::= (ConstDeclsConst) COMMA ConstDecl ConstDecls
+				|
+				(ConstDeclsEpsilon) /* epsilon */
+				;
+				
+Constant ::= (ConstNumber) NUMBER:value
+			|
+			(ConstChar) CHARACTER:value
+			|
+			(ConstBool) BOOL:value
+			;
+			
+VarDeclList ::= (VarDeclList) Type VarDecl VarDecls SEMI;
+
+VarDecl ::= (VarDeclVar) IDENT:varIdent
+			|
+			(VarDeclArray) IDENT:varIdent LBRACKET RBRACKET
+			|
+			(VarDeclError) error:l
+			{: parser.report_error("Sintaksna greska u definiciji promenljive na liniji " + lleft, null);  :}
+			;
+
+VarDecls ::= (VarDeclsMore) COMMA VarDecl VarDecls
+				|
+				(VarDeclsEnd) /* epsilon */
+				;
+
+MethodDeclList ::= (MethodDeclListMethod) MethodDeclList MethodDecl
+					|
+					(MethodDeclListEpsilon) /* epsilon */
+					;
+					
+MethodDecl ::= (MethodDecl) MethodSignature LPAREN FormPars RPAREN MethodVarDeclList LBRACE StatementList RBRACE;
+
+MethodVarDeclList ::= (MethodVarDeclListTrue) MethodVarDeclList VarDeclList
+					|
+					(MethodVarDeclListFalse) /* epsilon */
+					;
+
+MethodSignature ::= (MethodSignatureType) Type:returnType IDENT:methodIdent
+					|
+					(MethodSignatureVoid) VOID IDENT:methodIdent
+					;
+					
+FormPars ::= (FormParsTrue) FormParList 
+			| 
+			(FormParsFalse) /* epsilon */ 
+			;
+			
+FormParList ::= (FormParListMore) FormParList COMMA FormParDecl
+				|
+				(FormlParListEnd) FormParDecl
+				;
+					
+FormParDecl ::= (FormParDeclVar) Type IDENT:formParIdent
+				|
+				(FormParDeclArray) Type IDENT:formParIdent LBRACKET RBRACKET
+				|
+				(FormParDeclError) error:l
+				{: parser.report_error("Sintaksna greska u deklaraciji formalnog parametra funkcije na liniji " + lleft, null);  :}
+				;
+				
+Type ::= (Type) IDENT:typeIdent;	
+					
+StatementList ::= (StatementListTrue) StatementList Statement 
+					|
+				  (StatementListFalse) /* epsilon */
+				  ;
+
+Statement ::= (StatementSingle) SingleStatement
+			| 
+			(StatementMultiple) Statements
+			;
+
+SingleStatement ::= (SingleStatementDesignatorStatement) DesignatorStatement SEMI 
+			  		|
+			  		(SingleStatementIf) IF LPAREN Condition RPAREN Statement ElseStatement
+			  		|
+			  		(SingleStatementBreak) BREAK SEMI
+			  		|
+			  		(SingleStatementContinue) CONTINUE SEMI
+			  		|
+			  		(SingleStatementReturnNothing) RETURN SEMI
+			  		|
+			  		(SingleStatementReturnExpr) RETURN Expr:t SEMI
+			 	 	|
+			 	 	(SingleStatementRead) READ LPAREN Designator RPAREN SEMI
+			 	 	|
+			  		(SingleStatementPrint1) PRINT LPAREN Expr RPAREN SEMI 
+			  		|
+			  		(SingleStatementPrint2) PRINT LPAREN Expr COMMA NUMBER:width RPAREN SEMI
+			  		|
+			  		(SingleStatementDoWhile1) DoNonterminal Statement WhileNonterminal LPAREN RPAREN SEMI
+			  		|
+			  		(SingleStatementDoWhile2) DoNonterminal Statement WhileNonterminal LPAREN Condition RPAREN SEMI
+			  		|
+			  		(SingleStatementDoWhile3) DoNonterminal Statement WhileNonterminal LPAREN Condition COMMA DesignatorStatement RPAREN SEMI
+			  		;
+
+ElseStatement ::= (ElseStatementTrue) ElseNonterminal Statement
+				|
+				(ElseStatementFalse) /* epsilon */
+				;
+				
+ElseNonterminal ::= (ElseNonterminal) ELSE;
+			
+DoNonterminal ::= (DoNonterminal) DO;
+
+WhileNonterminal ::= (WhileNonterminal) WHILE;		
+			
+Statements ::= (Statements) LBRACE StatementList RBRACE;
+			  
+DesignatorStatement ::= (DesignatorStatementAssign) Designator Assignop DesignatorStatementAssignValue
+						|
+						(DesignatorStatementMethod) Designator LPAREN ActPars RPAREN
+						|
+						(DesignatorStatementInc) Designator INC
+						|
+						(DesignatorStatementDec) Designator DEC
+						|
+						(DesignatorStatementError) error:l
+						{: parser.report_error("Sintaksna greska u konstrukciji iskaza na liniji " + lleft, null);  :}
+						;
+						
+DesignatorStatementAssignValue ::= (DesignatorStatementAssignValueExpr) Expr
+									|
+									(DesignatorStatementAssignValueSetop) Designator Setop Designator
+									;
+			  
+ActPars ::= (ActParsMore) ActPar ActParList 
+			| 
+			(ActParsEnd) /* epsilon */ 
+			;
+			
+ActParList ::= (ActParListMore) COMMA ActPar ActParList
+				|
+				(ActParListEnd) /* epsilon */
+				;
+				
+ActPar ::= (ActPar) Expr;
+				
+Condition ::= (ConditionCorrect) CondTermList
+			|
+			(ConditionError) error:l
+			{: parser.report_error("Sintaksna greska u logickom iskazu na liniji " + lleft, null);  :}
+			;
+
+CondTermList ::= (CondTermListOr) CondTermList OR CondTerm
+				|
+				(CondTermListEnd) CondTerm
+				;
+				
+CondTerm ::= (CondTerm) CondFactList;
+
+CondFactList ::= (CondFactListAnd) CondFactList AND CondFact
+				|
+				(CondFactListEnd) CondFact
+				;
+				
+CondFact ::= (CondFactMore) Expr Relop Expr
+			|
+			(CondFactEnd) Expr
+			;
+			  
+Expr ::= (Expr) AddopTermList;
+
+AddopTermList ::= (AddopTermListMore) AddopTermList Addop Term
+				|
+				(AddopTermListEnd) Term
+				;
+				
+Term ::= (Term) MulopFactorList;
+
+MulopFactorList ::= (MulopFactorListMore) MulopFactorList Mulop SignedFactor
+					|
+					(MulopFactorListEnd) SignedFactor
+					;
+					
+SignedFactor ::= (SignedFactorPositive) Factor
+				|
+				(SignedFactorNegative) MINUS Factor
+				;
+					
+Factor ::= (FactorVar) Designator
+		   |
+		   (FactorFunction) Designator LPAREN ActPars RPAREN
+		   |
+		   (FactorNumber) NUMBER
+		   |
+		   (FactorChar) CHARACTER
+		   |
+		   (FactorBool) BOOL
+		   |
+		   (FactorNew) NEW Type LBRACKET Expr RBRACKET
+		   |
+		   (FactorExpr) LPAREN Expr RPAREN
+		   |
+		   (FactorMap) Designator MAP Designator
+		   ;
+
+Designator ::= (DesignatorVar) IDENT:designatorIdent
+				|
+				(DesignatorArray) DesignatorArrayName LBRACKET Expr RBRACKET
+				;
+		
+DesignatorArrayName ::= (DesignatorArrayName) IDENT:designatorIdent;
+
+Label ::= (Label) IDENT;
+
+Assignop ::= (Assignop) ASSIGN;
+
+Relop ::= (RelopEqual) EQUAL
+		|
+		(RelopNotequal) NOTEQUAL
+		|
+		(RelopGreater) GREATER
+		|
+		(RelopGreaterequal) GREATEREQUAL
+		|
+		(RelopLess) LESS
+		|
+		(RelopLessequal) LESSEQUAL
+		;	
+
+Addop ::= (AddopPlus) PLUS
+		|
+		(AddopMinus) MINUS
+		;
+		
+Mulop ::= (MulopMul) MUL
+		|
+		(MulopDiv) DIV
+		|
+		(MulopRem) REM
+		;
+		
+Setop ::= (Setop) UNION;
